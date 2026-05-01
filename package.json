@@ -1,0 +1,5 @@
+# Navigate to your project root
+cd /path/to/project
+
+# Install all dependencies from package.json
+npm install
